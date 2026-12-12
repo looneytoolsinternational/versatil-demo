@@ -39,6 +39,7 @@ test('mobile menu supports keyboard and correct expanded state', async ({ page }
   await page.goto('/');
   const button = page.locator('.menu-toggle');
   if (await button.isVisible()) {
+    await expect(page.getByRole('navigation')).toBeHidden();
     await button.focus();
     await page.keyboard.press('Enter');
     await expect(button).toHaveAttribute('aria-expanded', 'true');
@@ -46,6 +47,7 @@ test('mobile menu supports keyboard and correct expanded state', async ({ page }
     await page.keyboard.press('Escape');
     await expect(button).toHaveAttribute('aria-expanded', 'false');
     await expect(button).toBeFocused();
+    await expect(page.getByRole('navigation')).toBeHidden();
   } else await expect(page.getByRole('navigation')).toBeVisible();
 });
 
@@ -67,4 +69,41 @@ test('reduced motion cancels entrance and menu animations', async ({ page }) => 
   if (await button.isVisible()) await button.click();
   expect(await page.evaluate(() => document.getAnimations().length)).toBe(0);
   await expect(page.locator('h1')).toHaveCSS('opacity', '1');
+});
+
+test('motor details and comparison are operable by keyboard', async ({ page }) => {
+  await page.goto('/');
+  const inside = page.getByRole('button', { name: 'Interior', exact: true });
+  await inside.press('Enter');
+  await expect(inside).toHaveAttribute('aria-pressed', 'true');
+  const pin = page.getByRole('button', { name: 'Motor eléctrico' });
+  await pin.press('Enter');
+  await expect(page.locator('#info-motor')).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#info-motor')).toBeHidden();
+
+  const expand = page.getByRole('button', { name: 'Ampliar motorreductor' });
+  await expand.press('Enter');
+  const slider = page.getByRole('slider');
+  await expect(slider).toBeFocused();
+  await slider.press('Home');
+  await expect(slider).toHaveValue('0');
+  await slider.press('End');
+  await expect(slider).toHaveValue('100');
+  await page.keyboard.press('Escape');
+  await expect(expand).toBeFocused();
+});
+
+test('rental and import drafts follow the selected service', async ({ page }) => {
+  await page.goto('/renta');
+  await page.getByRole('link', { name: 'Consultar disponibilidad' }).first().click();
+  const draft = page.getByRole('link', { name: 'Abrir borrador' });
+  const rental = new URL(await draft.getAttribute('href'));
+  expect(rental.pathname).toBe('maquinaria@versatilconsulting.com.mx');
+  expect(rental.searchParams.get('body')).toContain('Ubicación de la obra');
+  await page.getByRole('link', { name: 'Consultoría NOM para importación' }).click();
+  const consulting = new URL(await draft.getAttribute('href'));
+  expect(consulting.pathname).toBe('nom@versatilconsulting.com.mx');
+  expect(consulting.searchParams.get('body')).toContain('País de origen');
+  expect(consulting.searchParams.get('body')).not.toContain('Ubicación de la obra');
 });

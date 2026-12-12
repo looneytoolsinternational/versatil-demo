@@ -8,7 +8,8 @@ const pages = new Set(['/', '/nosotros', '/consultoria', '/comercializacion',
   '/comercializacion/motorreductores', '/comercializacion/productos-industriales',
   '/renta', '/contacto', '/cotizar', '/aviso-de-privacidad']);
 const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8',
-  '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.jpg': 'image/jpeg' };
+  '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.jpg': 'image/jpeg',
+  '.webp': 'image/webp', '.woff2': 'font/woff2' };
 
 export function createApp() {
   return createServer({ requestTimeout: 30000, headersTimeout: 15000 }, async (req, res) => {

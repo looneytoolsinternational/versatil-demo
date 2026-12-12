@@ -3,194 +3,128 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Consulte opciones de equipo pesado y maquinaria ligera según las necesidades de su proyecto.">
+    <meta name="description" content="Consulte disponibilidad de retroexcavadoras para excavación, carga y movimiento de tierra. Indique municipio, fechas y horas de trabajo estimadas.">
     <meta name="robots" content="noindex,nofollow">
-    <meta name="theme-color" content="#102f40">
-    <title>
-      Renta de maquinaria | Versátil
-    </title>
+    <meta name="theme-color" content="#060e19">
+    <title>Renta de retroexcavadoras para obra | Versátil</title>
+    <link rel="icon" href="/assets/versatil-symbol.svg" type="image/svg+xml">
+    <link rel="preload" href="/assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin="anonymous">
     <link rel="stylesheet" href="/assets/styles.css">
-    <script src="/assets/app.js" defer>
-    </script>
+    <script src="/assets/app.js" defer></script>
   </head>
   <body>
-    <a class="skip" href="#contenido">
-      Saltar al contenido
-    </a>
-    <div class="topline">
-      <div class="container">
-        <span>
-          Consultoría · Suministro · Maquinaria
-        </span>
-        <span>
-          Versátil / Sitio en preparación
-        </span>
-      </div>
-    </div>
+    <a class="skip" href="#contenido">Saltar al contenido</a>
     <header class="header">
       <div class="container header-inner">
         <a class="brand" href="/">
-          <img class="brand-symbol" src="/assets/versatil-symbol.svg" width="340" height="370" alt="">
-          <span class="brand-type">
-            <span class="brand-name">
-              Versátil
-            </span>
-            <span class="brand-tagline">
-              Consultoría y Servicios Industriales
-            </span>
-          </span>
+          <img src="/assets/versatil-symbol.svg" width="42" height="46" alt="">
+          Versátil
         </a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">
-          Menú
+        <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false">
+          <span class="sr-only">Menú</span><svg class="icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg><svg class="icon icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg>
         </button>
-        <nav class="nav" id="navigation" aria-label="Navegación principal">
-          <a href="/">
-            Inicio
-          </a>
-          <a href="/nosotros">
-            Nosotros
-          </a>
-          <a href="/consultoria">
-            Consultoría
-          </a>
-          <a href="/comercializacion">
-            Comercialización
-          </a>
-          <a href="/renta" aria-current="page">
-            Renta
-          </a>
-          <a href="/contacto">
-            Contacto
-          </a>
-          <a class="button " href="/cotizar">
-            Cotización
-          </a>
+        <nav id="navigation" aria-label="Navegación principal">
+          <a href="/">Inicio</a>
+          <details class="service-menu current">
+            <summary>Servicios <svg class="icon icon-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <div class="dropdown">
+              <a href="/comercializacion">Suministro industrial</a>
+              <a href="/consultoria">Consultoría NOM</a>
+              <a href="/renta" aria-current="page">Renta de maquinaria</a>
+            </div>
+          </details>
+          <a href="/nosotros">Nosotros</a>
+          <a href="/contacto">Contacto</a>
         </nav>
+        <a class="button header-action" href="/cotizar">Cotizar <svg class="icon icon-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
       </div>
     </header>
     <main id="contenido">
-      <section class="page-hero">
-        <div class="container">
-          <div class="breadcrumbs">
-            <a href="/">
-              Inicio
-            </a>
-            / Área 03 / Renta de maquinaria
+      <section class="hero inner-hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Maquinaria para obra</p>
+            <h1>Renta de retroexcavadoras</h1>
+            <p class="intro">Para abrir zanjas, cargar material o mover tierra, consulte la disponibilidad de una retroexcavadora en la zona de su obra.</p>
+            <a class="button" href="/cotizar?departamento=renta">Consultar disponibilidad <svg class="icon icon-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
           </div>
-          <p class="eyebrow">
-            Área 03 / Renta de maquinaria
-          </p>
-          <h1>
-            Su proyecto marca
-            <br>
-            el punto de partida.
-          </h1>
-          <p class="intro">
-            Consulte opciones de equipo pesado y maquinaria ligera. Tipo de trabajo, ubicación y fechas ayudan a evaluar su requerimiento.
-          </p>
+          <div class="inner-photo"><img src="/assets/retroexcavadora.webp" srcset="/assets/retroexcavadora-768.webp 768w, /assets/retroexcavadora.webp 1280w" sizes="(max-width: 800px) 100vw, 52vw" width="1536" height="1024" alt="Retroexcavadora con cucharón frontal y brazo trasero en una obra" fetchpriority="high"></div>
         </div>
       </section>
-      <section class="container section two-col">
-        <div class="reading">
-          <h2>
-            Cuéntenos sobre el trabajo.
-          </h2>
-          <ul class="list">
-            <li>
-              Tipo de máquina o trabajo por realizar.
-            </li>
-            <li>
-              Municipio o ubicación general del proyecto.
-            </li>
-            <li>
-              Periodo requerido y horas estimadas.
-            </li>
-            <li>
-              Necesidad de operador, transporte y logística.
-            </li>
-          </ul>
-          <a class="button " href="/cotizar?departamento=renta">
-            Cotización
-          </a>
+
+      <section class="container detail">
+        <div>
+          <h2>Cuéntenos sobre la obra</h2>
+          <p>Si va a abrir una zanja, por ejemplo, indique el largo, el ancho y la profundidad aproximados. Una foto del terreno ayuda a revisar el acceso.</p>
         </div>
-        <aside class="panel">
-          <h2>
-            Equipo sujeto a confirmación
-          </h2>
-          <p>
-            Disponibilidad, capacidades, operador, flete y condiciones se revisan por solicitud.
-          </p>
-          <p>
-            No se muestra un catálogo de máquinas hasta contar con fichas e inventario validados.
-          </p>
-          <a class="contact-email" href="mailto:maquinaria@versatilconsulting.com.mx">
-            maquinaria@versatilconsulting.com.mx
-          </a>
-        </aside>
+        <ul class="checklist">
+          <li>
+            <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5 11-11"/></svg>
+            <div>
+              <h3>Trabajo y terreno</h3>
+              <p>Describa la tarea y el material que se va a mover. Mencione si hay pendientes o poco espacio para maniobrar.</p>
+            </div>
+          </li>
+          <li>
+            <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5 11-11"/></svg>
+            <div>
+              <h3>Ubicación y acceso</h3>
+              <p>Comparta el municipio, el estado y una referencia de la obra. Indique si el acceso tiene límite de ancho o altura.</p>
+            </div>
+          </li>
+          <li>
+            <svg class="icon icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5 11-11"/></svg>
+            <div>
+              <h3>Fechas y jornada</h3>
+              <p>Díganos qué día quiere empezar, cuántos días estima de trabajo y cuántas horas por jornada.</p>
+            </div>
+          </li>
+        </ul>
       </section>
-      <section class="container cta">
-        <h2>
-          Hablemos de lo que necesita su operación.
-        </h2>
-        <a class="button " href="/cotizar?departamento=renta">
-          Cotización
-        </a>
+      <section class="questions">
+        <div class="container detail">
+          <div>
+            <h2>Preguntas frecuentes</h2>
+            <a class="text-link" href="/cotizar?departamento=renta">Consultar disponibilidad <svg class="icon icon-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+          </div>
+          <div>
+            <details>
+              <summary>¿La renta incluye operador y traslado? <svg class="icon icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></summary>
+              <p>Indique si requiere operador y traslado al sitio. El área de renta le confirmará por correo qué incluye la cotización y los costos correspondientes.</p>
+            </details>
+            <details>
+              <summary>¿Puedo consultar si aún no tengo fecha exacta? <svg class="icon icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></summary>
+              <p>Sí. Comparta un rango tentativo y la duración estimada. La disponibilidad se confirma para las fechas y la ubicación de su obra.</p>
+            </details>
+          </div>
+        </div>
       </section>
     </main>
     <footer class="footer">
       <div class="container footer-grid">
         <div>
           <a class="brand" href="/">
-            <img class="brand-symbol" src="/assets/versatil-symbol.svg" width="340" height="370" alt="">
-            <span class="brand-type">
-              <span class="brand-name">
-                Versátil
-              </span>
-              <span class="brand-tagline">
-                Consultoría y Servicios Industriales
-              </span>
-            </span>
-          </a>
-          <p>
-            Gestión normativa, suministro industrial y opciones de maquinaria para su operación.
-          </p>
+          <img src="/assets/versatil-symbol.svg" width="42" height="46" alt="">
+          Versátil
+        </a>
+          <p>Consultoría y Servicios Industriales</p>
         </div>
         <div>
-          <h3>
-            Nuestras áreas
-          </h3>
-          <a href="/consultoria">
-            Consultoría
-          </a>
-          <a href="/comercializacion">
-            Comercialización
-          </a>
-          <a href="/renta">
-            Renta
-          </a>
+          <h2>Servicios</h2>
+          <a href="/comercializacion">Suministro industrial</a>
+          <a href="/consultoria">Consultoría NOM</a>
+          <a href="/renta">Renta de maquinaria</a>
         </div>
         <div>
-          <h3>
-            Contacto por departamento
-          </h3>
-          <a href="mailto:nom@versatilconsulting.com.mx">
-            nom@versatilconsulting.com.mx
-          </a>
-          <a href="mailto:administracion@versatilconsulting.com.mx">
-            administracion@versatilconsulting.com.mx
-          </a>
-          <a href="mailto:maquinaria@versatilconsulting.com.mx">
-            maquinaria@versatilconsulting.com.mx
-          </a>
+          <h2>Contacto por área</h2>
+          <a href="mailto:administracion@versatilconsulting.com.mx"><span class="sr-only">Comercialización </span>administracion@versatilconsulting.com.mx</a>
+          <a href="mailto:nom@versatilconsulting.com.mx"><span class="sr-only">Consultoría NOM </span>nom@versatilconsulting.com.mx</a>
+          <a href="mailto:maquinaria@versatilconsulting.com.mx"><span class="sr-only">Renta de maquinaria </span>maquinaria@versatilconsulting.com.mx</a>
         </div>
       </div>
       <div class="container footer-bottom">
-        <span>
-          © 2026 Versátil · Consultoría y Servicios Industriales
-        </span>
-        <a href="/aviso-de-privacidad">
-          Privacidad y datos personales
-        </a>
+        <span>© 2026 Versátil</span>
+        <a href="/aviso-de-privacidad">Aviso de privacidad</a>
       </div>
     </footer>
   </body>

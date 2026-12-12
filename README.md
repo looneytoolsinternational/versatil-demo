@@ -1,6 +1,24 @@
+# Versátil · Demo industrial
+
+Propuesta de rediseño a partir del [sitio de Aarón Serrano](https://github.com/aaroneserrano7-del/Cunsultoria-y-servicios-industriales-Versatil-/tree/8ccb604). La portada permite explorar un motorreductor y las páginas de servicio ayudan a preparar una solicitud de cotización por correo.
+
+![Vista interior del motorreductor en la portada de Versátil](docs/assets/demo-industrial.png)
+
+## Cómo probar la demo
+
+Con Node.js 24 o superior, abre una terminal en la raíz del repositorio y ejecuta `node server.js`. Abre [la web local](http://127.0.0.1:3000/) en el navegador.
+
+- En **Inicio**, alterna entre Exterior e Interior. Abre los puntos del motor y amplía la imagen para deslizar el comparador.
+- En **Servicios → Renta de maquinaria**, elige **Consultar disponibilidad** para ver el borrador de renta de una retroexcavadora.
+- En **Cotizar**, cambia de servicio y revisa cómo cambian el destinatario y los datos solicitados. Puedes copiar el mensaje o abrirlo en tu aplicación de correo.
+
+Las imágenes son ilustrativas. Las capturas y enlaces de la documentación original corresponden a la versión de referencia.
+
+---
+
 <img src="public/assets/versatil-symbol.svg" width="72" alt="V de Versátil con flecha ascendente">
 
-# Consultoría y Servicios Industriales Versátil
+## Consultoría y Servicios Industriales Versátil
 
 **Versátil** integra consultoría relacionada con NOM para importación, comercialización industrial y renta de maquinaria. Este repositorio contiene el sitio corporativo, su diseño aprobado, el código del frontend y del servidor Node.js, las pruebas y la documentación de la empresa y del producto web.
 
@@ -12,17 +30,17 @@ La denominación aportada para el proyecto es **Consultoría y Servicios Industr
 | --- | --- | --- |
 | Consultoría / NOM | Orientación y acompañamiento para revisar casos relacionados con NOM para importación. | [nom@versatilconsulting.com.mx](mailto:nom@versatilconsulting.com.mx) |
 | Comercialización industrial | Motorreductores y productos industriales. | [administracion@versatilconsulting.com.mx](mailto:administracion@versatilconsulting.com.mx) |
-| Renta de maquinaria | Consulta de equipo pesado y maquinaria ligera según el requerimiento. | [maquinaria@versatilconsulting.com.mx](mailto:maquinaria@versatilconsulting.com.mx) |
+| Renta de maquinaria | Consulta de retroexcavadoras por ubicación, trabajo y fechas. | [maquinaria@versatilconsulting.com.mx](mailto:maquinaria@versatilconsulting.com.mx) |
 
 **El correo electrónico es el único medio de contacto.** Las páginas muestran las direcciones completas y enlaces mailto; el visitante redacta y envía desde su propia cuenta. El sitio no contiene formularios, teléfono, WhatsApp ni envío SMTP y no necesita contraseñas de Google.
 
-## Sitio público
+## Sitio original de referencia
 
-[Ver la página de prueba de Versátil en Netlify](https://frolicking-kleicha-53d5d3.netlify.app/).
+[Ver la versión original en Netlify](https://frolicking-kleicha-53d5d3.netlify.app/).
 
-La publicación estática y la ejecución local usan el mismo frontend. El enlace de prueba no sustituye la revisión pendiente del texto completo del aviso de privacidad ni la confirmación del contenido corporativo antes de una publicación definitiva.
+El enlace de prueba no sustituye la revisión pendiente del texto completo del aviso de privacidad ni la confirmación del contenido corporativo antes de una publicación definitiva.
 
-## Documentación completa
+## Documentación del proyecto original
 
 | Documento | Alcance |
 | --- | --- |
@@ -55,7 +73,7 @@ El frontend usa HTML, CSS y JavaScript nativos. El servidor Node.js utiliza mód
 
 No existe una API de recepción de cotizaciones, base de datos o bandeja administrativa. `GET /api/health` describe el servidor local con `{ "status": "ok", "contact": "email" }`.
 
-## Diseño aprobado
+## Diseño original aprobado
 
 - V dorada con flecha ascendente y fondo transparente, junto a Versátil en tipografía serif.
 - Composición azul marino y fondo claro, con acentos cálidos y dorados.
@@ -66,7 +84,7 @@ No existe una API de recepción de cotizaciones, base de datos o bandeja adminis
 La descripción exacta de paleta, fuentes y tiempos está en [DISENO.md](docs/DISENO.md).
 
 <details>
-<summary>Ver capturas de la publicación en escritorio y móvil</summary>
+<summary>Ver capturas de la versión original en escritorio y móvil</summary>
 
 [Vista de escritorio](docs/assets/inicio-escritorio.png) · [Vista móvil](docs/assets/inicio-movil.png)
 
@@ -145,8 +163,8 @@ npm run build:static
 
 En PowerShell pueden usarse `npm.cmd` y `npx.cmd`. Las entregas generadas y node_modules están excluidos de Git.
 
-## GitHub y estado de revisión
+## Historial del repositorio original
 
-El proyecto completo está integrado en `main` mediante el [PR #1 fusionado](https://github.com/aaroneserrano7-del/Cunsultoria-y-servicios-industriales-Versatil-/pull/1), con autorización del propietario el 10 de noviembre de 2026. Las cinco comprobaciones del PR aprobaron Node.js 24 y 26 en Ubuntu y Windows, además de Chromium en cuatro tamaños. El workflow vuelve a ejecutarse en cada actualización de `main`; su resultado actual se consulta en [GitHub Actions](https://github.com/aaroneserrano7-del/Cunsultoria-y-servicios-industriales-Versatil-/actions).
+El proyecto original está integrado en `main` mediante el [PR #1 fusionado](https://github.com/aaroneserrano7-del/Cunsultoria-y-servicios-industriales-Versatil-/pull/1), con autorización del propietario el 10 de noviembre de 2026. Las cinco comprobaciones del PR aprobaron Node.js 24 y 26 en Ubuntu y Windows, además de Chromium en cuatro tamaños. El workflow vuelve a ejecutarse en cada actualización de `main`; su resultado actual se consulta en [GitHub Actions](https://github.com/aaroneserrano7-del/Cunsultoria-y-servicios-industriales-Versatil-/actions).
 
 La integración incorpora el código y la documentación al repositorio. La configuración de Netlify no conecta cuentas ni ejecuta una publicación por sí misma; el workflow de GitHub valida el proyecto y no incluye despliegue. El sitio de revisión conserva noindex. El texto íntegro del aviso de privacidad y los datos comerciales pendientes de confirmación están señalados en la documentación.
